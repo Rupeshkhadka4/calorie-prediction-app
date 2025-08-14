@@ -77,7 +77,7 @@ calorie-prediction-app/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/calorie-prediction-app.git
+https://github.com/Rupeshkhadka4/calorie-prediction-app.git
 cd calorie-prediction-app
 ```
 
@@ -199,5 +199,6 @@ If you encounter any issues or have questions:
 3. Run the minimal version as a fallback
 
 ---
+
 
 **Made with ❤️ and Python**
